@@ -1,0 +1,30 @@
+PANDUAN MEMBANGUN APK ASTRO SNIPER AI V4.3 DARI HP ANDROID
+
+PENTING
+- Ini membangun APK DEBUG untuk pengujian, bukan APK rilis.
+- Jangan masukkan password/OTP Olymp Trade ke proyek ini.
+- Build dilakukan oleh GitHub Actions. Repository publik membuat source dapat dilihat orang lain; jangan unggah data pribadi atau kredensial.
+
+FILE YANG DIPERLUKAN
+1. ASTRO_SNIPER_AI_V4_3_SOURCE.zip
+2. ASTRO_SNIPER_AI_V4_3_GITHUB_BUILD.yml
+
+LANGKAH
+1. Buka github.com dan masuk/daftar.
+2. Buat repository baru bernama astro-sniper-ai-build. Pilih Public agar Actions berjalan dengan kuota gratis standar; pahami bahwa source yang diunggah akan terlihat publik. Jangan menambahkan data pribadi.
+3. Di repository, pilih Add file > Upload files.
+4. Upload ASTRO_SNIPER_AI_V4_3_SOURCE.zip lalu Commit changes.
+5. Buat workflow: Add file > Create new file.
+6. Pada nama file, ketik tepat: .github/workflows/build-astro.yml
+7. Buka file ASTRO_SNIPER_AI_V4_3_GITHUB_BUILD.yml yang disediakan, salin seluruh isinya, tempel ke editor GitHub, lalu Commit changes.
+8. Buka tab Actions. Pilih Build ASTRO SNIPER AI V4.3 APK. Tekan Run workflow jika belum berjalan otomatis.
+9. Tunggu sampai job selesai. Jika hijau, buka run tersebut, cari bagian Artifacts, unduh ASTRO-SNIPER-AI-V4.3-debug-APK.zip.
+10. Ekstrak ZIP artifact. Di dalamnya ada app-debug.apk. Buka file APK di Android dan izinkan instalasi dari sumber tersebut bila Android meminta.
+
+JIKA BUILD GAGAL
+- Buka run Actions yang merah.
+- Salin bagian error merah terakhir dan kirim ke ChatGPT agar dapat diperbaiki.
+- Jangan instal APK dari build yang gagal.
+
+BATASAN
+APK debug belum ditandatangani sebagai rilis Play Store. Aplikasi belum diuji pada perangkat Android fisik. Pemantauan layar hanya berjalan setelah persetujuan dialog Android. Pembacaan candle screenshot bersifat eksperimental dan wajib divalidasi dengan chart nyata. Gunakan akun demo saja.
